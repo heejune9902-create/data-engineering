@@ -107,3 +107,7 @@ docs/images/                     diagrams used in this README
 - Laptop-scale numbers on public or synthetic data; nothing here was tuned for or run in production.
 - The incremental-batch baseline polls `updated_at`, so it cannot detect deletes by design. That gap is what the comparison measures.
 - The Airflow Compose file is adapted from the Apache Airflow local example ([NOTICE](third_party/airflow/NOTICE)).
+
+## License
+
+[MIT](LICENSE). The adapted Airflow Compose configuration remains under the Apache License 2.0 ([NOTICE](third_party/airflow/NOTICE)).
